@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "simplelaser",
+  "version": "${version}",
+  "name": "Simple Orbital Laser",
+  "description": "Adds /leser command that spawns a vertical laser beam from sky to ground.",
+  "authors": [
+    "You"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.simplelaser.SimpleLaserMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": ">=1.21.0"
+  }
+}
